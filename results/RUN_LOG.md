@@ -28,7 +28,7 @@ Python version and the pinned package versions in `requirements.txt`. The detail
 | `oracle_diagnostic_cases.csv` | `python src/oracle_diag.py (post-hoc, after the locked test)` | Original benchmark run, frozen before the test split (Oct 2026) | 2026-10-13 22:25 | `7e3eef60bbbb2501` |
 | `oracle_diagnostic_cases_r30.csv` | `python src/oracle_diag.py 30` | Original benchmark run, frozen before the test split (Oct 2026) | 2026-10-13 22:25 | `7e3eef60bbbb2501` |
 | `oracle_diagnostic_r30.csv` | `python src/oracle_diag.py 30` | Original benchmark run, frozen before the test split (Oct 2026) | 2026-10-13 22:25 | `5b687848644575a0` |
-| `paper_check.csv` | `(not listed)` |  | 2026-12-09 10:20 | `8b1127999fee3f40` |
+| `paper_check.csv` | `python src/paper_check.py` | Check of every number printed in the paper | 2026-12-09 10:20 | `8b1127999fee3f40` |
 | `report_meta.json` | `python src/final_report.py` | Original benchmark run, frozen before the test split (Oct 2026) | 2026-10-13 22:25 | `ab31d42e3cf59b29` |
 | `repro_report.json` | `python src/repro_check.py on a fresh clone` | Clean-room reproduction check, 13 Oct 2026 | 2026-10-13 22:25 | `2c3c8c921dcbc8d5` |
 | `repro_report_2026-12-09_public_clone.json` | `python src/repro_check.py on a fresh clone of the public GitHub repository` | Clean-room reproduction check, 9 Dec 2026 | 2026-12-09 10:30 | `947a6da7741c533f` |

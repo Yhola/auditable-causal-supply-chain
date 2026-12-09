@@ -38,6 +38,7 @@ PRODUCER = {
     "grounding_eval_ref.json": ("python src/grounding_eval.py (after RB.fit('ref'))", CR),
     "grounding_cases_ref.csv": ("python src/grounding_eval.py (after RB.fit('ref'))", CR),
     "repro_report.json": ("python src/repro_check.py on a fresh clone", CHK + ", 13 Oct 2026"),
+    "paper_check.csv": ("python src/paper_check.py", "Check of every number printed in the paper"),
     "repro_report_2026-12-09_public_clone.json": ("python src/repro_check.py on a fresh clone of the public GitHub repository", CHK + ", 9 Dec 2026"),
 }
 PKGS = ["numpy", "pandas", "scipy", "statsmodels", "scikit-learn", "lightgbm", "networkx", "simpy", "dowhy", "ortools",

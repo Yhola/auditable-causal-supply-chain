@@ -14,6 +14,27 @@ gunzip -k outputs/records_ref_test.jsonl.gz outputs/records_ref_val.jsonl.gz
 
 `src/repro_check.py` does this for you if you skip it.
 
+## Independent reproduction in Google Colab (9 December 2026)
+
+Every experiment in the paper was re-run from this public repository in Google Colab, on Google's machine (AMD EPYC, 2 CPU cores, no GPU), under the first author's Google account. The executed notebook, with every output, is public:
+
+**https://colab.research.google.com/drive/1KhG0nNyyP9LAI6jJgX3rgmnn3w8Ubxuf**
+
+The notebook is `notebooks/reproduce_paper.ipynb` in this repository; anyone can open it with the Colab button below and run it again (about 2 hours, no account or key needed).
+
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Yhola/auditable-causal-supply-chain/blob/main/notebooks/reproduce_paper.ipynb)
+
+What that run showed:
+
+- Dataset counts match the paper (17,325 events, 25,427 evidence items, 250 nodes, 4,865 cases, 93/34/42 material cases).
+- The clean-room check passed all six steps: 12 unit tests; models refitted from the training split; 1,500 re-run decisions identical; every table rebuilt with zero difference; simulator truth re-generated with zero cost difference.
+- **148 of 148 numbers printed in the paper match the recomputed values.**
+- 26 of 28 results files are identical to the published ones. Two differ, and the notebook's last cell lists every differing value:
+  - `table_netsize.csv` differs only in the `latency_ms` column (wall-clock time, which changes on every machine).
+  - `retrieval_eval_ref.json` differs in three values: noisy-evidence recall@1 is 0.71119 instead of 0.71133 (one of 6,911 claims ranked differently, a near-tie that flips with floating-point differences between CPU types), noisy MRR differs by 0.00007 and one mean similarity by 0.00000003. The value printed in the paper (0.711) is unchanged.
+
+Three earlier Colab notebooks from September and October 2026 (data collection and language-model tests from an earlier version of this project) are described in `evidence/README.md`.
+
 ## Where and when each result was produced
 
 `results/RUN_LOG.md` lists, for every results file, the command that produced it, the run it belongs to (original benchmark, camera-ready analysis or clean-room check), its date, its SHA-256 checksum and the computing environment. Everything ran on CPU; no GPU, Colab or LLM was used.
