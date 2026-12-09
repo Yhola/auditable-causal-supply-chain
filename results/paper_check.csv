@@ -1,0 +1,149 @@
+paper item,value,printed in paper,recomputed,match
+Table II,A_rule macro-F1,0.221,0.221,True
+Table II,A_rule recall,0.214,0.214,True
+Table II,A_rule false alarm,0.085,0.085,True
+Table II,A_rule regret,6051.0,6051.0,True
+Table II,A_rule act rate,0.074,0.074,True
+Table II,B_ml macro-F1,0.305,0.305,True
+Table II,B_ml recall,0.281,0.281,True
+Table II,B_ml false alarm,0.012,0.012,True
+Table II,B_ml regret,2272.0,2272.0,True
+Table II,B_ml act rate,0.003,0.003,True
+Table II,E_proposed macro-F1,0.341,0.341,True
+Table II,E_proposed recall,0.348,0.348,True
+Table II,E_proposed false alarm,0.02,0.02,True
+Table II,E_proposed regret,2131.0,2131.0,True
+Table II,E_proposed act rate,0.0,0.0,True
+Table II,H_hold macro-F1,0.164,0.164,True
+Table II,H_hold recall,0.0,0.0,True
+Table II,H_hold false alarm,0.0,0.0,True
+Table II,H_hold regret,2127.0,2127.0,True
+Table II,H_hold act rate,0.0,0.0,True
+Table II note,A_rule macro-F1 CI low,0.195,0.195,True
+Table II note,A_rule macro-F1 CI high,0.251,0.251,True
+Table II note,B_ml macro-F1 CI low,0.252,0.252,True
+Table II note,B_ml macro-F1 CI high,0.347,0.347,True
+Table II note,E_proposed macro-F1 CI low,0.282,0.282,True
+Table II note,E_proposed macro-F1 CI high,0.39,0.39,True
+Sec. VII-A,A_rule regret on material cases,66807.0,66807.0,True
+Sec. VII-A,B_ml regret on material cases,61286.0,61286.0,True
+Sec. VII-A,E_proposed regret on material cases,57897.0,57897.0,True
+Table III,E_no_causal macro-F1,0.201,0.201,True
+Table III,E_no_causal recall,0.119,0.119,True
+Table III,E_no_causal false alarm,0.016,0.016,True
+Table III,E_no_causal regret,2127.0,2127.0,True
+Table III,E_no_audit macro-F1,0.337,0.337,True
+Table III,E_no_audit recall,0.338,0.338,True
+Table III,E_no_audit false alarm,0.018,0.018,True
+Table III,E_no_audit regret,2131.0,2131.0,True
+Table III,E_no_optimiser macro-F1,0.31,0.31,True
+Table III,E_no_optimiser recall,0.238,0.238,True
+Table III,E_no_optimiser false alarm,0.014,0.014,True
+Table III,E_no_optimiser regret,2670.0,2670.0,True
+Table III,E_no_verify macro-F1,0.31,0.31,True
+Table III,E_no_verify recall,0.238,0.238,True
+Table III,E_no_verify false alarm,0.014,0.014,True
+Table III,E_no_verify regret,2268.0,2268.0,True
+Sec. VII-A,Friedman chi-square,664.9,664.9,True
+Sec. VII-A,E-A regret difference,-3919.0,-3919.0,True
+Sec. VII-A,E-A Holm p (x1e39),4.7,4.7,True
+Sec. VII-A,E-B regret difference,-140.0,-140.0,True
+Sec. VII-A,E-B Holm p,0.023,0.023,True
+Sec. VII-A,E-B cases that differ,8.0,8.0,True
+Sec. VII-A,E-H regret difference,4.0,4.0,True
+Sec. VII-A,E-H p,0.36,0.36,True
+Sec. VII-A,macro-F1 E-A,0.12,0.12,True
+Sec. VII-A,macro-F1 E-A Holm p,0.002,0.002,True
+Sec. VII-A,macro-F1 E-B,0.036,0.036,True
+Sec. VII-A,macro-F1 E-B Holm p,0.238,0.238,True
+Sec. VII-A oracle,"never-act regret, material cases",57778.0,57778.0,True
+Sec. VII-A oracle,true-exposure regret,12974.0,12974.0,True
+Sec. VII-A oracle,"CI of change, low",-121975.0,-121975.0,True
+Sec. VII-A oracle,"CI of change, high",0.0,0.0,True
+Sec. VII-A oracle,cases acted,2.0,2.0,True
+Sec. VII-A oracle,saving vs holding,1881758.0,1881758.0,True
+Sec. VII-A oracle,variant with true late units,22185.0,22185.0,True
+Sec. VII-A oracle,rule on same cases,73895.0,73895.0,True
+Sec. VII-A oracle,ML on same cases,61424.0,61424.0,True
+Table IV,gcm MAE,4628.0,4628.0,True
+Table IV,gcm bias,-3419.0,-3419.0,True
+Table IV,gcm Spearman,0.35,0.35,True
+Table IV,gcm material AUC,0.91,0.91,True
+Table IV,linear MAE,8487.0,8487.0,True
+Table IV,linear bias,3131.0,3131.0,True
+Table IV,linear Spearman,0.39,0.39,True
+Table IV,linear material AUC,0.91,0.91,True
+Table IV,misspec MAE,8545.0,8545.0,True
+Table IV,misspec bias,3086.0,3086.0,True
+Table IV,misspec Spearman,0.41,0.41,True
+Table IV,misspec material AUC,0.92,0.92,True
+Table IV,naive MAE,12419.0,12419.0,True
+Table IV,naive bias,-3307.0,-3307.0,True
+Table IV,naive Spearman,0.35,0.35,True
+Table IV,naive material AUC,0.93,0.93,True
+Table IV,test units,187.0,187.0,True
+Table IV,test cases,117.0,117.0,True
+Table IV note,mean true effect,6235.0,6235.0,True
+Table V,hit_R1 material,0.37,0.37,True
+Table V,hit_R1 exposed,0.3,0.3,True
+Table V,hit_R2 material,0.4,0.4,True
+Table V,hit_R2 exposed,0.37,0.37,True
+Table V,hit_R3 material,0.59,0.59,True
+Table V,hit_R3 exposed,0.47,0.47,True
+Table V,aff_R0 material,0.075,0.075,True
+Table V,aff_R0 exposed,0.342,0.342,True
+Table V,aff_R1 material,0.16,0.16,True
+Table V,aff_R1 exposed,0.378,0.378,True
+Table V,aff_R2 material,0.233,0.233,True
+Table V,aff_R2 exposed,0.364,0.364,True
+Table V,aff_R3 material,0.289,0.289,True
+Table V,aff_R3 exposed,0.412,0.412,True
+Table V,aff_R4 material,0.359,0.359,True
+Table V,aff_R4 exposed,0.485,0.485,True
+Sec. VII-D,affected F1 without the gate (material),0.146,0.146,True
+Sec. VII-D,"semantic gain, exposed",0.07,0.07,True
+Sec. VII-D,semantic gain CI low,0.02,0.02,True
+Sec. VII-D,semantic gain CI high,0.12,0.12,True
+Sec. VII-D,"semantic gain, material",0.03,0.03,True
+Sec. VII-D,"model gap, exposed",0.1,0.1,True
+Sec. VII-D,"model gap, material",0.19,0.19,True
+Sec. VII-D,oracle expected F1 (exposed),0.61,0.61,True
+Sec. VII-D,class accuracy (%),99.0,99.0,True
+Sec. VII-D,median location error (km),0.3,0.3,True
+Sec. VII-D,material cases with no hit node,21.0,21.0,True
+Sec. VII-D,"max location error (km), printed as 'none more than 76'",76.0,76.0,True
+Sec. VII-D,floods in exposed cases,90.0,90.0,True
+Table VI,base material cases,42.0,42.0,True
+Table VI,base A_rule regret,14316.0,14316.0,True
+Table VI,base B_ml regret,6468.0,6468.0,True
+Table VI,base E_proposed regret,6079.0,6079.0,True
+Table VI,base H_hold regret,6067.0,6067.0,True
+Table VI,sensA material cases,53.0,53.0,True
+Table VI,sensA A_rule regret,22549.0,22549.0,True
+Table VI,sensA B_ml regret,16873.0,16873.0,True
+Table VI,sensA E_proposed regret,13937.0,13937.0,True
+Table VI,sensA H_hold regret,19580.0,19580.0,True
+Table VI,sensB material cases,50.0,50.0,True
+Table VI,sensB A_rule regret,23299.0,23299.0,True
+Table VI,sensB B_ml regret,15757.0,15757.0,True
+Table VI,sensB E_proposed regret,15705.0,15705.0,True
+Table VI,sensB H_hold regret,15554.0,15554.0,True
+Table VI,sensC material cases,64.0,64.0,True
+Table VI,sensC A_rule regret,41176.0,41176.0,True
+Table VI,sensC B_ml regret,37457.0,37457.0,True
+Table VI,sensC E_proposed regret,31256.0,31256.0,True
+Table VI,sensC H_hold regret,43382.0,43382.0,True
+Sec. VII-F,C: CI low E-never,-31426.0,-31426.0,True
+Sec. VII-F,C: CI high E-never,142.0,142.0,True
+Sec. VII-F,C: cases where E saved,4.0,4.0,True
+Sec. VII-E,geo E in-distribution,0.293,0.293,True
+Sec. VII-E,geo E held out,0.242,0.242,True
+Sec. VII-E,geo B held out,0.292,0.292,True
+Sec. VII-E,geo B in-distribution,0.303,0.303,True
+Sec. VII-E,cyber E held out,0.177,0.177,True
+Sec. VII-E,cyber E full training,0.163,0.163,True
+Sec. VII-E,small network E,0.34,0.34,True
+Sec. VII-E,large network E,0.374,0.374,True
+Sec. VII-E,small network B,0.203,0.203,True
+Sec. VII-G,recall@1 clean,0.888,0.888,True
+Sec. VII-G,recall@1 noisy,0.711,0.711,True

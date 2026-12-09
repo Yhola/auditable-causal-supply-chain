@@ -66,6 +66,8 @@ Steps R3 and R4 download the sentence-embedding model `sentence-transformers/all
 | Frozen-reference scores before the disclosed re-scoring | `results/scores_ref_test_frozen_reference.csv` | kept unchanged |
 | Data counts (Section III) | `manifests/*.json*` | `src/collect_*.py`, `src/build_events.py` |
 
+The benchmark is the 4,865 cases listed in `data/processed/CASE_ref.csv`. The folder `data/processed/cases/ref/` also holds 442 leftover truth files (337 GDACS, 105 USGS) from the hazard shortlist that was rebuilt during validation (see `documentation_validation_log.md`, step 7). They are not in the case list, and no script reads them: every experiment loads its cases through `load_split()` in `src/run_benchmark.py`, which reads only the cases listed in `CASE_ref.csv`. They are kept so the folder matches the original run exactly.
+
 Case-level scores are in `results/scores_ref_test.csv`, with one row per case, evidence condition and system. Ground truth for each case is in `data/processed/cases/<network>/<case_id>.json`. It is written only by the simulator.
 
 ## 4. Folder guide
