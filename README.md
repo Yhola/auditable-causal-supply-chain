@@ -14,6 +14,10 @@ gunzip -k outputs/records_ref_test.jsonl.gz outputs/records_ref_val.jsonl.gz
 
 `src/repro_check.py` does this for you if you skip it.
 
+## Where and when each result was produced
+
+`results/RUN_LOG.md` lists, for every results file, the command that produced it, the run it belongs to (original benchmark, camera-ready analysis or clean-room check), its date, its SHA-256 checksum and the computing environment. Everything ran on CPU; no GPU, Colab or LLM was used.
+
 ## 1. What you can check, and how long it takes
 
 | Check | Command | Time on 2 CPUs | What it shows |
