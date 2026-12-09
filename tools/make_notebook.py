@@ -60,6 +60,7 @@ code("""
 PY = "/content/venv/bin/python"
 import os; os.environ["OMP_NUM_THREADS"] = "1"; os.environ["TOKENIZERS_PARALLELISM"] = "false"
 os.environ["MPLBACKEND"] = "Agg"   # Colab sets an inline plotting backend that the separate environment does not have
+os.environ["PATH"] = "/content/venv/bin:" + os.environ["PATH"]   # so that "python3" inside scripts is this environment too
 !{PY} --version
 !{PY} -c "import numpy, pandas, sklearn, dowhy, ortools, simpy; print('numpy', numpy.__version__, '| pandas', pandas.__version__, '| scikit-learn', sklearn.__version__, '| dowhy', dowhy.__version__, '| ortools', ortools.__version__)"
 """)

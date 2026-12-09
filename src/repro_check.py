@@ -29,14 +29,14 @@ def sh(cmd):
 
 
 def R1():
-    code, out = sh("python3 -m pytest -q tests")
+    code, out = sh(f"{sys.executable} -m pytest -q tests")
     REP["R1_pytest"] = {"pass": code == 0, "tail": out.strip().splitlines()[-1] if out.strip() else ""}
 
 
 def R2():
     snap = ROOT / "outputs/_orig_results"; shutil.rmtree(snap, ignore_errors=True)
     shutil.copytree(ORIG if ORIG else ROOT / "results", snap)
-    for cmd in ("python3 -W ignore src/analyse.py main ref", "python3 -W ignore src/final_report.py"):
+    for cmd in (f"{sys.executable} -W ignore src/analyse.py main ref", f"{sys.executable} -W ignore src/final_report.py"):
         code, out = sh(cmd)
         if code:
             REP["R2_rescore"] = {"pass": False, "error": out}; return
@@ -109,18 +109,18 @@ def R6():
     """Stress tests: scenario inputs rebuild exactly, tables rebuild from committed truth and records, the
     case-level verifier passes, and the truth of 4 scenario-C cases re-simulates to the same costs."""
     out = {}
-    code, o = sh("python3 src/make_scenarios.py --check"); out["inputs"] = code == 0
+    code, o = sh(f"{sys.executable} src/make_scenarios.py --check"); out["inputs"] = code == 0
     snap = ROOT / "outputs/_orig_results"
     if not snap.exists():
         shutil.copytree(ORIG if ORIG else ROOT / "results", snap)
-    code, o = sh("python3 -W ignore src/sens_eval.py table")
+    code, o = sh(f"{sys.executable} -W ignore src/sens_eval.py table")
     if code:
         REP["R6_sensitivity"] = {"pass": False, "error": o}; return
     for f in ("table_sensitivity.csv", "table_sensitivity_ranks.csv"):
         a, b = pd.read_csv(snap / f), pd.read_csv(ROOT / "results" / f)
         num = a.select_dtypes("number").columns
         out[f] = a.shape == b.shape and bool(np.allclose(a[num], b[num], rtol=1e-9, atol=1e-6))
-    code, o = sh("python3 src/sens_verify.py"); out["verifier"] = code == 0
+    code, o = sh(f"{sys.executable} src/sens_verify.py"); out["verifier"] = code == 0
     import cases as CS
     from twin import Network
     net = Network("sensC"); S = pd.read_csv(ROOT / "data/processed/CASE_sensC.csv").set_index("case_id")
