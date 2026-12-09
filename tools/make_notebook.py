@@ -59,6 +59,7 @@ code("""
 !uv pip install -q -p /content/venv/bin/python -r requirements.txt --extra-index-url https://download.pytorch.org/whl/cpu --index-strategy unsafe-best-match
 PY = "/content/venv/bin/python"
 import os; os.environ["OMP_NUM_THREADS"] = "1"; os.environ["TOKENIZERS_PARALLELISM"] = "false"
+os.environ["MPLBACKEND"] = "Agg"   # Colab sets an inline plotting backend that the separate environment does not have
 !{PY} --version
 !{PY} -c "import numpy, pandas, sklearn, dowhy, ortools, simpy; print('numpy', numpy.__version__, '| pandas', pandas.__version__, '| scikit-learn', sklearn.__version__, '| dowhy', dowhy.__version__, '| ortools', ortools.__version__)"
 """)
@@ -126,11 +127,7 @@ md("""
 These retrain without cyber events or without the Americas, and apply the frozen models to the 126- and 500-node
 networks (Section VII-E). Skip to Section 12 if you only need Part A.
 """)
-code("""
-!for g in cat geo; do {PY} -W ignore src/ood.py fit $g > /dev/null && {PY} -W ignore src/ood.py run $g 0 1 > /dev/null && echo "OOD $g done"; done
-!for t in small large; do {PY} -W ignore src/netsize.py $t 0 1 > /dev/null && cp outputs/records_${t}_test_w0.jsonl outputs/records_${t}_test.jsonl && echo "network $t done"; done
-!{PY} -W ignore src/final_report.py > /dev/null && echo "tables rebuilt"
-""")
+code("!bash tools/run_part_b.sh {PY}")
 md("""
 ## 12. Compare every regenerated file with the published results
 
