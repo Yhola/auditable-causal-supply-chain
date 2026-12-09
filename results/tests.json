@@ -1,0 +1,76 @@
+{
+ "friedman_regret": {
+  "chi2": 664.8689189189165,
+  "p": 8.699784103702643e-144,
+  "n_cases": 1141,
+  "systems": [
+   "E_proposed",
+   "A_rule",
+   "B_ml",
+   "H_hold"
+  ]
+ },
+ "regret_pairs": [
+  {
+   "comparison": "E_proposed - A_rule",
+   "metric": "regret",
+   "n_cases": 1141,
+   "mean_diff": -3919.451269654784,
+   "ci_lo": -4809.845302340056,
+   "ci_hi": -3124.2625494413383,
+   "wilcoxon_p": 1.5617321350600668e-39,
+   "rank_biserial": -0.9814504881450488,
+   "n_nonzero": 239,
+   "holm_p": 4.685196405180201e-39
+  },
+  {
+   "comparison": "E_proposed - B_ml",
+   "metric": "regret",
+   "n_cases": 1141,
+   "mean_diff": -140.33270110301007,
+   "ci_lo": -316.83905444298836,
+   "ci_hi": -30.21416587262508,
+   "wilcoxon_p": 0.011718685599768628,
+   "rank_biserial": -1.0,
+   "n_nonzero": 8,
+   "holm_p": 0.023437371199537257
+  },
+  {
+   "comparison": "E_proposed - H_hold",
+   "metric": "regret",
+   "n_cases": 1141,
+   "mean_diff": 4.382120946538175,
+   "ci_lo": -4.081168162206304e-13,
+   "ci_hi": 13.146362839614781,
+   "wilcoxon_p": 0.3572725590318747,
+   "rank_biserial": 0.5,
+   "n_nonzero": 4,
+   "holm_p": 0.3572725590318747
+  }
+ ],
+ "macro_f1_pairs": [
+  {
+   "comparison": "E_proposed - A_rule",
+   "metric": "macro_f1",
+   "mean_diff": 0.12014555372937769,
+   "ci_lo": 0.06506284723796617,
+   "ci_hi": 0.17063447200341741,
+   "boot_p": 0.001,
+   "holm_p": 0.002
+  },
+  {
+   "comparison": "E_proposed - B_ml",
+   "metric": "macro_f1",
+   "mean_diff": 0.036294712472533186,
+   "ci_lo": -0.024985356789449725,
+   "ci_hi": 0.09253750713134512,
+   "boot_p": 0.238,
+   "holm_p": 0.238
+  }
+ ],
+ "false_alarm_E_vs_A": {
+  "A_only": 428,
+  "E_only": 75,
+  "binom_p": 4.626039505297901e-61
+ }
+}

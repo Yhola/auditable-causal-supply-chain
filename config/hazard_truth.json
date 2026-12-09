@@ -1,0 +1,300 @@
+{
+ "_note": "Stylised hidden truth parameters (assumptions, not fitted damage functions). Systems never see this file.",
+ "EQ": {
+  "radius_mult": 2.0,
+  "radius_km": [
+   0,
+   0
+  ],
+  "duration_days": [
+   10,
+   70
+  ],
+  "recovery_days": [
+   7,
+   30
+  ],
+  "susceptibility": {
+   "T3": 1.0,
+   "T2": 0.9,
+   "T1": 0.8,
+   "PLANT": 0.8,
+   "PORT_EXP": 0.7,
+   "PORT_IMP": 0.7,
+   "WH": 0.5,
+   "DC": 0.5
+  },
+  "edge_delay": {
+   "radius_mult": 1.5,
+   "prob": 0.6,
+   "days": [
+    2,
+    6
+   ],
+   "duration": [
+    5,
+    20
+   ]
+  }
+ },
+ "TC": {
+  "radius_km": [
+   60,
+   300
+  ],
+  "duration_days": [
+   3,
+   14
+  ],
+  "recovery_days": [
+   2,
+   10
+  ],
+  "susceptibility": {
+   "T3": 0.4,
+   "T2": 0.4,
+   "T1": 0.4,
+   "PLANT": 0.4,
+   "PORT_EXP": 1.0,
+   "PORT_IMP": 1.0,
+   "WH": 0.5,
+   "DC": 0.5
+  },
+  "edge_delay": {
+   "radius_mult": 1.2,
+   "prob": 0.8,
+   "days": [
+    2,
+    7
+   ],
+   "duration": [
+    3,
+    12
+   ]
+  }
+ },
+ "FL": {
+  "radius_km": [
+   40,
+   220
+  ],
+  "duration_days": [
+   7,
+   45
+  ],
+  "recovery_days": [
+   5,
+   25
+  ],
+  "susceptibility": {
+   "T3": 0.8,
+   "T2": 0.8,
+   "T1": 0.8,
+   "PLANT": 0.9,
+   "PORT_EXP": 0.5,
+   "PORT_IMP": 0.5,
+   "WH": 0.9,
+   "DC": 0.8
+  },
+  "edge_delay": {
+   "radius_mult": 1.3,
+   "prob": 0.7,
+   "days": [
+    2,
+    8
+   ],
+   "duration": [
+    5,
+    25
+   ]
+  }
+ },
+ "VO": {
+  "radius_km": [
+   20,
+   80
+  ],
+  "duration_days": [
+   4,
+   20
+  ],
+  "recovery_days": [
+   3,
+   10
+  ],
+  "susceptibility": {
+   "T3": 0.6,
+   "T2": 0.6,
+   "T1": 0.6,
+   "PLANT": 0.6,
+   "PORT_EXP": 0.5,
+   "PORT_IMP": 0.5,
+   "WH": 0.4,
+   "DC": 0.4
+  },
+  "edge_delay": {
+   "radius_mult": 3.0,
+   "prob": 0.5,
+   "days": [
+    1,
+    4
+   ],
+   "duration": [
+    3,
+    10
+   ]
+  }
+ },
+ "WF": {
+  "radius_km": [
+   15,
+   70
+  ],
+  "duration_days": [
+   4,
+   18
+  ],
+  "recovery_days": [
+   3,
+   12
+  ],
+  "susceptibility": {
+   "T3": 0.7,
+   "T2": 0.7,
+   "T1": 0.7,
+   "PLANT": 0.7,
+   "PORT_EXP": 0.3,
+   "PORT_IMP": 0.3,
+   "WH": 0.7,
+   "DC": 0.7
+  },
+  "edge_delay": {
+   "radius_mult": 1.5,
+   "prob": 0.6,
+   "days": [
+    1,
+    4
+   ],
+   "duration": [
+    3,
+    12
+   ]
+  }
+ },
+ "port_disruption": {
+  "mode": "nearest",
+  "radius_km": [
+   80,
+   220
+  ],
+  "match_prob": 0.75,
+  "severity": [
+   0.4,
+   1.0
+  ],
+  "duration_days": [
+   3,
+   21
+  ],
+  "recovery_days": [
+   2,
+   8
+  ],
+  "susceptibility": {
+   "PORT_EXP": 1.0,
+   "PORT_IMP": 1.0
+  }
+ },
+ "supplier_factory": {
+  "mode": "nearest",
+  "radius_km": [
+   60,
+   180
+  ],
+  "match_prob": 0.6,
+  "severity": [
+   0.4,
+   1.0
+  ],
+  "duration_days": [
+   7,
+   60
+  ],
+  "recovery_days": [
+   5,
+   25
+  ],
+  "susceptibility": {
+   "T3": 1.0,
+   "T2": 1.0,
+   "T1": 1.0,
+   "PLANT": 0.8
+  }
+ },
+ "cyber_operational": {
+  "mode": "nearest",
+  "radius_km": [
+   100,
+   300
+  ],
+  "match_prob": 0.35,
+  "severity": [
+   0.5,
+   1.0
+  ],
+  "duration_days": [
+   3,
+   18
+  ],
+  "recovery_days": [
+   2,
+   8
+  ],
+  "susceptibility": {
+   "T1": 1.0,
+   "PLANT": 1.0,
+   "PORT_EXP": 0.8,
+   "PORT_IMP": 0.8,
+   "WH": 1.0,
+   "DC": 1.0
+  }
+ },
+ "logistics_transport": {
+  "mode": "nearest",
+  "radius_km": [
+   100,
+   300
+  ],
+  "match_prob": 0.0,
+  "severity": [
+   0.2,
+   0.5
+  ],
+  "duration_days": [
+   5,
+   25
+  ],
+  "recovery_days": [
+   2,
+   6
+  ],
+  "susceptibility": {
+   "PORT_EXP": 0.3,
+   "PORT_IMP": 0.3,
+   "WH": 0.3,
+   "DC": 0.3
+  },
+  "edge_delay": {
+   "radius_mult": 1.0,
+   "prob": 0.85,
+   "days": [
+    3,
+    10
+   ],
+   "duration": [
+    5,
+    25
+   ]
+  }
+ }
+}

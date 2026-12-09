@@ -1,0 +1,6 @@
+__pycache__/
+.pytest_cache/
+outputs/models_*.pkl
+outputs/records_ref_test.jsonl
+outputs/records_ref_val.jsonl
+outputs/_orig_results/

@@ -1,0 +1,25 @@
+{
+  "warmup_days": 30,
+  "horizon_days": 180,
+  "detection_lag_days": 1,
+  "pipeline_slots": 128,
+  "jitter_prob": 0.05,
+  "road_km_per_day": 600,
+  "dc_safety_days": 2,
+  "dc_throughput_mult": 1.5,
+  "backorder_cost": 1.0,
+  "holding_cost": 0.01,
+  "recovery_threshold_frac": 0.02,
+  "levers": {
+    "window_days": 60,
+    "backlog_cap_days": 60,
+    "alt_qualification_days": 7,
+    "alt_extra_lead": 2,
+    "alt_spare_fraction": 0.8,
+    "alt_fixed": 40000, "alt_unit": 3.0,
+    "divert_extra_lead": 2, "divert_fixed": 25000, "divert_unit": 1.5,
+    "air_lead_days": 3, "air_daily_fraction": 0.25, "air_max_queue_fraction": 0.3, "expedite_fixed": 15000, "air_unit": 12.0,
+    "realloc_keep_cover": 8, "realloc_fraction": 0.5, "realloc_days": 10, "realloc_lead_days": 5, "realloc_fixed": 10000, "realloc_unit": 4.0,
+    "shift_uplift": 0.12, "shift_fixed": 30000, "shift_unit": 2.0
+  }
+}

@@ -1,0 +1,6 @@
+{
+ "scenario": "sensA",
+ "buffer_mult": 0.5,
+ "backorder_mult": 1.0,
+ "note": "prespecified stress test of frozen policies"
+}

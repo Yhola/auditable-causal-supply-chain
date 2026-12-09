@@ -1,0 +1,25 @@
+{
+ "gdelt_candidate_urls": 68413,
+ "after_time_filter_dedupe": 65580,
+ "unmapped_generic": 43968,
+ "articles_clustered": 21612,
+ "clusters": 9378,
+ "gdacs_raw": 73480,
+ "gdacs_after_eq_filter": 7695,
+ "events": 17325,
+ "evidence": 25427,
+ "by_category": {
+  "natural_hazard": 9249,
+  "supplier_factory": 3386,
+  "logistics_transport": 2100,
+  "cyber_operational": 1605,
+  "port_disruption": 985
+ },
+ "by_split": {
+  "train": 9931,
+  "test": 4316,
+  "val": 3076
+ },
+ "usgs_gdacs_eq_matches": 2863,
+ "gdelt_hazard_links": 332
+}

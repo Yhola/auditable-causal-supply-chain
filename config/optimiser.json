@@ -1,0 +1,1 @@
+{"budget": 1500000, "min_region_late_units": 200, "air_utilisation": 0.8, "air_effectiveness": 0.6, "realloc_utilisation": 0.8, "realloc_effectiveness": 0.7, "k_best": 3, "planning_reps": 3, "scenarios": 4, "coverage_p": 0.3}

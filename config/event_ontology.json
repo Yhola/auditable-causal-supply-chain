@@ -1,0 +1,65 @@
+{
+ "version": "1.1-frozen-2026-10-12",
+ "note": "Controlled disruption ontology. Regexes run on the hyphen-normalised URL path slug (GDELT 1.0 has no titles). Classes map onto network-level disruption mechanisms used by the digital twin. v1.1 adds hyphen word boundaries and an operational-context requirement for cyber; v1.1 matches are a strict subset of v1.0 matches, so v1.0 was used as the collection filter and v1.1 for classification.",
+ "classes": {
+  "natural_hazard": {
+   "mechanism": "capacity_loss_at_location",
+   "subtypes": [
+    "EQ",
+    "TC",
+    "FL",
+    "VO",
+    "WF"
+   ]
+  },
+  "port_disruption": {
+   "mechanism": "port_throughput_loss"
+  },
+  "logistics_transport": {
+   "mechanism": "edge_lead_time_increase"
+  },
+  "supplier_factory": {
+   "mechanism": "node_capacity_loss"
+  },
+  "cyber_operational": {
+   "mechanism": "node_capacity_loss_short"
+  },
+  "none": {
+   "mechanism": "no_network_effect"
+  }
+ },
+ "url_slug_patterns": {
+  "supply_chain_disruption": "supply-chain-(disruption|disruptions|crisis|shortage|shortages|chaos|bottleneck|bottlenecks|snarl|woes)",
+  "port_disruption": "(port|ports|dock|docks|terminal|harbou?r)-(closure|closures|closed|closes|shut|shutdown|strike|strikes|congestion|blockade|backlog|halt|halted|suspend|suspended)|(dockworkers?|longshore(men|workers)?|port-workers?)-(strike|walkout|stoppage)",
+  "electronics_factory": "(chip|chips|semiconductor|semiconductors|component|components|wafer)-(shortage|shortages|plant-fire|factory-fire|fab-fire)|(fab|foundry|chip-plant|chip-factory|semiconductor-plant|electronics-factory)-(fire|shutdown|halt|halted|outage|closure|explosion|suspend)",
+  "supplier_disruption": "(factory|plant|supplier|production|manufacturing)-(fire|shutdown|shutdowns|halt|halted|halts|explosion|closure|suspended|suspends|bankruptcy|collapse|outage|stoppage)",
+  "logistics_transport": "(shipping|freight|logistics|cargo|container|trucking|rail|transport)-(disruption|disruptions|chaos|crisis|halt|halted|delays|strike|strikes|suspended|stoppage)|(rail|railway|truckers?|drivers?|freight)-(strike|strikes|walkout|blockade)|(canal|strait)-(blocked|closure|closed|disruption|attacks?)|red-sea-(shipping|attacks?|crisis)",
+  "cyber_operational": "ransomware|cyber-?attacks?|cyberattacks?|(it|system|systems|computer)-outages?|hack(ed|ers)?-(shut|halt|disrupt)",
+  "natural_hazard_operations": "(earthquake|quake|flood|floods|flooding|typhoon|hurricane|cyclone|wildfire|wildfires|tsunami|eruption)-(.*-)?(factory|factories|plant|plants|port|ports|production|supply|shipping|chip|chips|semiconductor|logistics|output|operations)"
+ },
+ "class_map": {
+  "port_disruption": "port_disruption",
+  "electronics_factory": "supplier_factory",
+  "supplier_disruption": "supplier_factory",
+  "logistics_transport": "logistics_transport",
+  "cyber_operational": "cyber_operational",
+  "natural_hazard_operations": "natural_hazard",
+  "supply_chain_disruption": null
+ },
+ "class_priority": [
+  "cyber_operational",
+  "port_disruption",
+  "supplier_factory",
+  "logistics_transport",
+  "natural_hazard"
+ ],
+ "url_slug_patterns_v1_1": {
+  "supply_chain_disruption": "(?:^|-)supply-chains?-(disruption|disruptions|crisis|shortage|shortages|chaos|bottleneck|bottlenecks|snarl|woes)(?:-|$)",
+  "port_disruption": "(?:^|-)((sea)?ports?|docks?|terminals?|harbou?rs?)-(closure|closures|closed|closes|shut|shutdown|strike|strikes|congestion|blockade|backlog|halt|halted|suspend|suspended)(?:-|$)|(?:^|-)(dockworkers?|longshore(men|workers)?|port-workers?)-(strike|walkout|stoppage)(?:-|$)",
+  "electronics_factory": "(?:^|-)(chips?|semiconductors?|components?|wafers?)-(shortage|shortages|plant-fire|factory-fire|fab-fire)(?:-|$)|(?:^|-)(fab|foundry|chip-plant|chip-factory|semiconductor-plant|electronics-factory)-(fire|shutdown|halt|halted|outage|closure|explosion|suspend)(?:-|$)",
+  "supplier_disruption": "(?:^|-)(factory|plant|supplier|production|manufacturing)-(fire|shutdown|shutdowns|halt|halted|halts|explosion|closure|suspended|suspends|bankruptcy|collapse|outage|stoppage)(?:-|$)",
+  "logistics_transport": "(?:^|-)(shipping|freight|logistics|cargo|container|trucking|rail|transport)-(disruption|disruptions|chaos|crisis|halt|halted|delays|strike|strikes|suspended|stoppage)(?:-|$)|(?:^|-)(rail|railway|truckers?|freight)-(strike|strikes|walkout|blockade|blockades)(?:-|$)|(?:^|-)(canal|strait)-(blocked|closure|closed|disruption|attacks?)(?:-|$)|(?:^|-)red-sea-(shipping|attacks?|crisis)(?:-|$)",
+  "cyber_operational": "(?=.*(?:^|-)(ransomware|cyber-?attacks?|cyberattacks?|it-outages?|systems?-outages?|hacked|hackers)(?:-|$))(?=.*(?:^|-)(factory|factories|plant|plants|production|port|ports|terminal|logistics|shipping|manufactur\\w*|chipmaker|semiconductor|supplier|operations|halts?|shut|shuts|disrupts?|disruption|outage)(?:-|$))",
+  "natural_hazard_operations": "(?:^|-)(earthquake|quake|flood|floods|flooding|typhoon|hurricane|cyclone|wildfire|wildfires|tsunami|eruption)-(.*-)?(factory|factories|plant|plants|port|ports|production|supply|shipping|chip|chips|semiconductor|logistics|output|operations)(?:-|$)"
+ }
+}

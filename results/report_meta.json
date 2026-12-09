@@ -1,0 +1,10 @@
+{
+ "tau": {
+  "E_proposed": 0.0,
+  "E_no_retrieval": 0.0,
+  "E_no_causal": 0.0,
+  "E_no_audit": 0.0,
+  "E_no_optimiser": 0.0,
+  "E_no_verify": 0.0
+ }
+}

@@ -1,0 +1,11 @@
+{
+ "seed": 2026101201,
+ "near_km": 600,
+ "min_news_sources": 2,
+ "far_negative_fraction": 0.35,
+ "affected_min_units": 50,
+ "material_cost": 10000,
+ "reps_train": 10,
+ "reps_eval": 30,
+ "affected_deficit_days": 1.0
+}

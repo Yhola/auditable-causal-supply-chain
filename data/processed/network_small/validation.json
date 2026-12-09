@@ -1,0 +1,70 @@
+{
+ "nodes": 126,
+ "edges": 181,
+ "by_type": {
+  "T3": 25,
+  "T2": 25,
+  "MARKET": 25,
+  "T1": 20,
+  "WH": 8,
+  "DC": 8,
+  "PLANT": 5,
+  "PORT_EXP": 5,
+  "PORT_IMP": 5
+ },
+ "weakly_connected": true,
+ "orphans": [],
+ "acyclic": true,
+ "t3_reaching_market": 25,
+ "tier_order_ok": true,
+ "unused_supply_nodes": [],
+ "empty_wh_dc": [],
+ "demand_total": 10000.0,
+ "plant_total": 10000.0,
+ "alt_edges": 64,
+ "countries_supply": {
+  "CHN": 22,
+  "KOR": 9,
+  "TWN": 7,
+  "USA": 7,
+  "VNM": 5,
+  "SGP": 5,
+  "FRA": 4,
+  "MYS": 4,
+  "DEU": 3,
+  "NLD": 3,
+  "THA": 2,
+  "MEX": 2,
+  "JPN": 1,
+  "CZE": 1
+ },
+ "countries_market": {
+  "USA": 8,
+  "CHN": 4,
+  "SGP": 3,
+  "IND": 2,
+  "TWN": 2,
+  "MEX": 2,
+  "DEU": 1,
+  "ITA": 1,
+  "KOR": 1,
+  "NLD": 1
+ },
+ "lead_days_by_mode": {
+  "road": {
+   "min": 2.0,
+   "mean": 3.2,
+   "max": 8.0
+  },
+  "sea": {
+   "min": 4.0,
+   "mean": 19.2,
+   "max": 35.0
+  },
+  "supply": {
+   "min": 2.0,
+   "mean": 7.6,
+   "max": 23.0
+  }
+ }
+}

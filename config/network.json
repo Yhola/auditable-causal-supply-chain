@@ -1,0 +1,133 @@
+{
+ "seed": 20261012,
+ "counts": {
+  "T3": 50,
+  "T2": 50,
+  "T1": 40,
+  "PLANT": 10,
+  "PORT_EXP": 10,
+  "PORT_IMP": 10,
+  "WH": 15,
+  "DC": 15,
+  "MARKET": 50
+ },
+ "n_supplier_countries": 14,
+ "n_market_countries": 20,
+ "t1_per_plant": 4,
+ "inputs_per_supplier": 2,
+ "prox_km": 2500,
+ "sea_km_per_day": 650,
+ "road_km_per_day": 600,
+ "port_handling_days": 3,
+ "total_daily_demand": 10000,
+ "spare_range": [
+  0.1,
+  0.4
+ ],
+ "cover_days": {
+  "T3": [
+   2,
+   5
+  ],
+  "T2": [
+   2,
+   6
+  ],
+  "T1": [
+   2,
+   7
+  ],
+  "PLANT": [
+   3,
+   10
+  ],
+  "PORT_EXP": [
+   0,
+   0
+  ],
+  "PORT_IMP": [
+   0,
+   0
+  ],
+  "WH": [
+   4,
+   10
+  ],
+  "DC": [
+   2,
+   6
+  ],
+  "MARKET": [
+   0,
+   0
+  ]
+ },
+ "recovery_days": [
+  5,
+  25
+ ],
+ "alt_prob": 0.5,
+ "major_ports": [
+  "Shanghai",
+  "Singapore",
+  "Ningbo",
+  "Shenzhen",
+  "Qingdao",
+  "Guangzhou",
+  "Tianjin",
+  "Rotterdam",
+  "Antwerpen",
+  "Xiamen",
+  "Kaohsiung",
+  "Dalian",
+  "Los Angeles",
+  "Hamburg",
+  "Laem Chabang",
+  "New York",
+  "Newark",
+  "Long Beach",
+  "Ho Chi Minh City",
+  "Savannah",
+  "Dubai",
+  "Colombo",
+  "Bombay",
+  "Madras",
+  "Tokyo",
+  "Yokohama",
+  "Kobe",
+  "Manzanillo",
+  "Bremerhaven",
+  "Southampton",
+  "Valencia",
+  "Algeciras",
+  "Oakland",
+  "Seattle",
+  "Tacoma",
+  "Vancouver",
+  "Houston",
+  "Charleston",
+  "Norfolk",
+  "Le Havre",
+  "Gdansk",
+  "Keelung",
+  "Taichung",
+  "Veracruz",
+  "Prince Rupert",
+  "Montreal",
+  "Piraeus",
+  "Barcelona",
+  "Trieste",
+  "Santos",
+  "Durban",
+  "Jeddah",
+  "Salalah",
+  "Tanjung Priok",
+  "Manila",
+  "Lianyungang",
+  "Yantai",
+  "Fuzhou",
+  "Zhuhai",
+  "Chittagong"
+ ],
+ "sea_detour_factor": 1.35
+}

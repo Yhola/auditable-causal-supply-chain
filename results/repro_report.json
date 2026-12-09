@@ -1,0 +1,88 @@
+{
+ "R1_pytest": {
+  "pass": true,
+  "tail": "12 passed in 2.34s"
+ },
+ "R3_refit": {
+  "pass": true,
+  "refit_sha256": "697b00e61392df1d7069d598e8ef92a91e4b49f9c4a55a8b3bd766ccdaebef13",
+  "frozen_sha256": "001ebb5abb2a325e2f478709eca5419baa4f1a9fff7a4ef5bf7a2f2fa62ac945",
+  "byte_identical": false
+ },
+ "R4_rerun": {
+  "pass": true,
+  "n_records": 1500,
+  "n_cases": 100,
+  "mismatches": [],
+  "n_mismatch": 0
+ },
+ "R2_rescore": {
+  "pass": true,
+  "files": {
+   "table_main_pooled.csv": {
+    "same_shape": true,
+    "max_abs_diff": 0.0
+   },
+   "table_by_condition.csv": {
+    "same_shape": true,
+    "max_abs_diff": 0.0
+   },
+   "table_robustness.csv": {
+    "same_shape": true,
+    "max_abs_diff": 0.0
+   },
+   "summary_ref_test_pooled.csv": {
+    "same_shape": true,
+    "max_abs_diff": 0.0
+   },
+   "table_ood.csv": {
+    "same_shape": true,
+    "max_abs_diff": 0.0
+   },
+   "table_netsize.csv": {
+    "same_shape": true,
+    "max_abs_diff": 0.0
+   },
+   "risk_coverage.csv": {
+    "same_shape": true,
+    "max_abs_diff": 0.0
+   },
+   "tests.json": {
+    "identical": true
+   }
+  }
+ },
+ "R5_truth": {
+  "pass": true,
+  "cases": [
+   "C-GDACS-FL1103301",
+   "C-GDACS-FL1103621",
+   "C-GDACS-TC1001294",
+   "C-GDELT-007810",
+   "C-GDELT-008648",
+   "C-GDELT-009068",
+   "C-GDACS-FL1103106",
+   "C-GDACS-FL1103539",
+   "C-GDACS-FL1104118",
+   "C-GDELT-007529",
+   "C-GDELT-008076",
+   "C-GDELT-008676"
+  ],
+  "actions_compared": 47,
+  "max_abs_cost_diff": 0.0
+ },
+ "R6_sensitivity": {
+  "pass": true,
+  "inputs": true,
+  "table_sensitivity.csv": true,
+  "table_sensitivity_ranks.csv": true,
+  "verifier": true,
+  "truth_cases": [
+   "C-GDACS-FL1103301",
+   "C-GDACS-FL1103339",
+   "C-GDACS-FL1103388",
+   "C-GDACS-FL1103473"
+  ],
+  "truth_max_abs_cost_diff": 0.0
+ }
+}

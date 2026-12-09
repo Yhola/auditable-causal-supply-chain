@@ -1,0 +1,15 @@
+{
+ "usgs": 3115,
+ "gdacs": 73480,
+ "gdacs_by_type": {
+  "EQ": 37324,
+  "WF": 31615,
+  "FL": 3745,
+  "TC": 647,
+  "VO": 149
+ },
+ "combined": 76595,
+ "dup_ids": 0,
+ "missing_start": 0,
+ "missing_lat": 0
+}
